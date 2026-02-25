@@ -1,0 +1,235 @@
+/* Thiết lập cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: darkslategray;
+  padding: 20px;
+}
+
+/* Tiêu đề và Thanh điều hướng */
+/* Container bao quanh toàn bộ phần đầu */
+.header-container {
+  text-align: center;
+  padding: 60px 20px 20px;
+}
+
+/* Khung tròn cho ảnh đại diện */
+.avatar-wrapper {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px;
+  border-radius: 50%; /* Tạo hình tròn */
+  padding: 5px;
+  background: linear-gradient(45deg, #3498db, #2c3e50); /* Viền màu gradient */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover; /* Giữ ảnh không bị méo */
+  border: 4px solid white; /* Viền trắng ngăn cách ảnh và màu gradient */
+  transition: transform 0.5s ease;
+}
+
+/* Hiệu ứng xoay nhẹ khi di chuột vào avatar */
+.avatar:hover {
+  transform: scale(1.05) rotate(10deg);
+}
+
+/* Định dạng dòng chữ tên và mô tả */
+.header-container h1 {
+  margin-bottom: 5px;
+  font-size: 2.2rem;
+  color: #ecf0f1;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+/* Container của toàn bộ thanh menu */
+nav {
+  position: sticky;
+  top: 20px;
+  z-index: 1000;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+/* Thanh menu - Nơi chứa hiệu ứng Glassmorphism */
+nav ul {
+  list-style: none !important;
+  display: flex !important;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 20px;
+  border-radius: 50px;
+
+  /* Cải thiện độ tương phản */
+  background: rgba(
+    20,
+    30,
+    40,
+    0.85
+  ) !important; /* Màu nền tối hơn và đặc hơn một chút */
+  backdrop-filter: blur(15px) saturate(150%) !important; /* Tăng độ bão hòa màu phía sau */
+  -webkit-backdrop-filter: blur(15px) saturate(150%);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4); /* Đổ bóng đậm hơn để tách biệt với nội dung bên dưới */
+}
+
+nav ul li a {
+  text-decoration: none !important;
+  color: #ffffff !important;
+  font-weight: 700; /* Làm chữ đậm hơn để dễ đọc */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); /* Thêm bóng cho chữ để nổi bật trên mọi nền */
+  padding: 8px 20px;
+  border-radius: 20px;
+  display: block;
+
+  /* Điều chỉnh lại hiệu ứng: mượt hơn, không bị giật */
+  transition: all 0.3s ease-out !important;
+}
+
+/* HIỆU ỨNG HOVER: Phải di chuột vào mới thấy */
+nav ul li a:hover {
+  background-color: #3498db !important;
+  color: white !important;
+
+  /* Giảm độ nhảy xuống: chỉ bay lên 3px và phóng to nhẹ 1.05 */
+  transform: translateY(-3px) scale(1.05);
+
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+  text-shadow: none; /* Bỏ bóng chữ khi đã có nền xanh */
+}
+
+/* Hiệu ứng cho liên kết đang được chọn (tùy chọn) */
+nav ul li a:active {
+  transform: scale(0.95); /* Hiệu ứng lún xuống khi bấm */
+}
+
+/* Vùng chứa ảnh nền */
+.hero-area {
+  position: relative; /* Để làm mốc cho lớp hero-mask */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("Images/8gzzz2g3af471.webp");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 80px 20px 120px; /* Tăng padding dưới để tạo không gian cho mask */
+  margin: -20px -20px 0 -20px;
+  text-align: center;
+}
+
+/* Hiệu ứng làm mượt phần phân cách (Mặt nạ mờ) */
+.hero-mask {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  /* Chuyển từ trong suốt sang màu nền darkslategray của bạn */
+  background: linear-gradient(to bottom, transparent, darkslategray);
+}
+
+/* Đưa Nav ra ngoài để giữ tính Sticky */
+nav {
+  position: sticky;
+  top: 20px;
+  z-index: 1001;
+  max-width: 600px;
+  margin: -40px auto 50px; /* Margin âm giúp đẩy Nav đè lên phần ảnh nền */
+}
+
+section {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 100px; /* Cách mép trên 100px khi bấm từ menu */
+}
+
+h2 {
+  color: #3498db;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  margin-bottom: 15px;
+  padding-bottom: 5px;
+}
+
+/* Danh sách Dự án */
+#projects ul {
+  display: block;
+  background: transparent;
+  padding: 0;
+}
+
+#projects li {
+  background: #ecf0f1;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-left: 5px solid #3498db;
+  border-radius: 4px;
+  color: #2c3e50;
+}
+
+/*Phần Liên hệ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: #fff;
+  border-radius: 15px;
+  text-decoration: none;
+  color: #2c3e50;
+  border: 2px solid #ecf0f1;
+  transition: all 0.3s ease;
+}
+
+.contact-card i {
+  font-size: 2.5rem; /* Phóng to icon */
+  margin-bottom: 10px;
+  color: #3498db;
+}
+
+/* Hiệu ứng khi di chuột vào từng thẻ */
+.contact-card:hover {
+  transform: translateY(-10px);
+  border-color: #3498db;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card:hover i {
+  color: #2c3e50; /* Đổi màu icon khi hover */
+}
+
+/*Hiệu ứng Responsive (cho điện thoại) */
+@media (max-width: 600px) {
+  ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
