@@ -1,4 +1,5 @@
 /* Thiết lập cơ bản */
+<<<<<<< HEAD
 
 * {
   transition:
@@ -56,24 +57,40 @@ nav ul {
   background: var(--nav-bg) !important;
 }
 
+=======
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+<<<<<<< HEAD
+=======
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: darkslategray;
+  padding: 20px;
+}
+
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 /* Tiêu đề và Thanh điều hướng */
 /* Container bao quanh toàn bộ phần đầu */
 .header-container {
   text-align: center;
   padding: 60px 20px 20px;
 }
+<<<<<<< HEAD
 /* Định dạng dòng chữ tên và mô tả */
 .header-container h1 {
   margin-bottom: 5px;
   font-size: 2.2rem;
   color: var(--text-main); /* Đổi từ #ecf0f1 thành biến này */
 }
+=======
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 
 /* Khung tròn cho ảnh đại diện */
 .avatar-wrapper {
@@ -100,6 +117,16 @@ nav ul {
   transform: scale(1.05) rotate(10deg);
 }
 
+<<<<<<< HEAD
+=======
+/* Định dạng dòng chữ tên và mô tả */
+.header-container h1 {
+  margin-bottom: 5px;
+  font-size: 2.2rem;
+  color: #ecf0f1;
+}
+
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 .subtitle {
   color: #7f8c8d;
   font-style: italic;
@@ -136,12 +163,19 @@ nav ul {
 
   border: 1px solid rgba(255, 255, 255, 0.2);
   box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4); /* Đổ bóng đậm hơn để tách biệt với nội dung bên dưới */
+<<<<<<< HEAD
   background: var(--nav-bg) !important;
+=======
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 }
 
 nav ul li a {
   text-decoration: none !important;
+<<<<<<< HEAD
   color: var(--text-main) !important;
+=======
+  color: #ffffff !important;
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
   font-weight: 700; /* Làm chữ đậm hơn để dễ đọc */
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); /* Thêm bóng cho chữ để nổi bật trên mọi nền */
   padding: 8px 20px;
@@ -169,6 +203,7 @@ nav ul li a:active {
   transform: scale(0.95); /* Hiệu ứng lún xuống khi bấm */
 }
 
+<<<<<<< HEAD
 .theme-btn {
   /* 1. Vị trí cố định ở góc trên bên phải */
   position: fixed;
@@ -209,6 +244,8 @@ nav ul li a:active {
   transition: transform 0.4s ease;
 }
 
+=======
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 /* Vùng chứa ảnh nền */
 .hero-area {
   position: relative; /* Để làm mốc cho lớp hero-mask */
@@ -224,13 +261,17 @@ nav ul li a:active {
 }
 
 /* Hiệu ứng làm mượt phần phân cách (Mặt nạ mờ) */
+<<<<<<< HEAD
 /* Thiết lập chung cho cả 2 mặt nạ */
+=======
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 .hero-mask {
   position: absolute;
   bottom: 0;
   left: 0;
   width: 100%;
   height: 150px;
+<<<<<<< HEAD
   transition: opacity 0.4s ease-in-out !important; /* Chỉ transition độ mờ */
   pointer-events: none; /* Để không cản trở việc click */
   will-change: opacity; /* Tối ưu hiệu suất khi thay đổi opacity */
@@ -255,6 +296,10 @@ nav ul li a:active {
 
 [data-theme="light"] .light-mask {
   opacity: 1; /* Hiện mask sáng */
+=======
+  /* Chuyển từ trong suốt sang màu nền darkslategray của bạn */
+  background: linear-gradient(to bottom, transparent, darkslategray);
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 }
 
 /* Đưa Nav ra ngoài để giữ tính Sticky */
@@ -269,6 +314,7 @@ nav {
 section {
   max-width: 800px;
   margin: 0 auto 40px;
+<<<<<<< HEAD
   /* Thay background: rgb(28, 28, 44); bằng biến: */
   background: var(--bg-section);
   padding: 30px;
@@ -283,6 +329,13 @@ p {
   margin-bottom: 15px;
   color: var(--text-main); /* Thay #e5ecf0 bằng biến này */
   line-height: 1.8;
+=======
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 100px; /* Cách mép trên 100px khi bấm từ menu */
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 }
 
 h2 {
@@ -304,7 +357,11 @@ h2 {
   background: #ecf0f1;
   margin-bottom: 10px;
   padding: 15px;
+<<<<<<< HEAD
   border-left: 5px solid #05f8ab;
+=======
+  border-left: 5px solid #3498db;
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
   border-radius: 4px;
   color: #2c3e50;
 }
@@ -333,7 +390,11 @@ h2 {
 .contact-card i {
   font-size: 2.5rem; /* Phóng to icon */
   margin-bottom: 10px;
+<<<<<<< HEAD
   color: #545db9c4;
+=======
+  color: #3498db;
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 }
 
 /* Hiệu ứng khi di chuột vào từng thẻ */
@@ -343,6 +404,7 @@ h2 {
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
+<<<<<<< HEAD
 .contact-card:hover i.fa-github {
   color: #333; /* Đổi màu icon khi hover */
 }
@@ -353,6 +415,10 @@ h2 {
 
 .contact-card:hover i.fa-linkedin {
   color: #0077b5;
+=======
+.contact-card:hover i {
+  color: #2c3e50; /* Đổi màu icon khi hover */
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
 }
 
 /*Hiệu ứng Responsive (cho điện thoại) */
@@ -362,6 +428,7 @@ h2 {
     align-items: center;
   }
 }
+<<<<<<< HEAD
 
 /* Thong bao chuyen trang contact */
 .toast-msg {
@@ -393,3 +460,5 @@ h2 {
     opacity: 1;
   }
 }
+=======
+>>>>>>> 13b38983966ebc3edf38a44426cdce5b9e99a39e
